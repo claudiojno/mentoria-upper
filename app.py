@@ -11,7 +11,7 @@ import requests
 app = Flask(__name__)
 
 # ===== ALTERE AQUI PARA MOSTRAR DEPLOY ATUALIZADO =====
-APP_VERSION = "v1.0.0"
+APP_VERSION = "v2.0.0"
 DEPLOY_DATE = "2026-02-09"
 # =======================================================
 
